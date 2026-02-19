@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+redis
+numpy
+numba
+scipy
+polars
+duckdb
+pyyaml
+pydantic
+python-dotenv
+google-generativeai
+pyotp
+httpx
+websockets
+smartapi-python
